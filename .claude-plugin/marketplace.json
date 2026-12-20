@@ -6,7 +6,7 @@
     },
     "metadata": {
         "description": "For robotics and engineering related tasks.",
-        "version": "0.8.0"
+        "version": "0.9.0"
     },
     "plugins": [
         {
@@ -21,6 +21,7 @@
                 "./skills/paper-figures",
                 "./skills/pixi-workspace",
                 "./skills/research-code-validation",
+                "./skills/resource-download",
                 "./skills/robotics-conventions",
                 "./skills/ros2-conventions",
                 "./skills/ste-writing",
